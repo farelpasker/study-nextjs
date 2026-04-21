@@ -17,7 +17,7 @@ const getProduct = async () => {
 export default async function DetailProductPage({
   params,
 }: DetailProductPageProps) {
-  const { slug } = await params;
+  const { slug = [] } = await params;
   const products = await getProduct();
   console.log("products: ", products);
 
